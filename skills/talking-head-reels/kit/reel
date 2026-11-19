@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Launcher: runs a kit script from the current job folder with the kit's Python environment.
+#   reel setup | new <folder> | prep all | cuts | segwords | build | render <mode> | qc <check> | cards
+KIT="$(cd "$(dirname "$0")" && pwd)"
+RH="${REELS_HOME:-$HOME/.talking-head-reels}"
+PY="$RH/venv/bin/python"; [ -x "$PY" ] || PY=python3
+export PYTHONPATH="$KIT${PYTHONPATH:+:$PYTHONPATH}"
+cmd="$1"; [ $# -gt 0 ] && shift
+case "$cmd" in
+  setup) exec bash "$KIT/setup.sh" "$@" ;;
+  new)   [ -n "$1" ] || { echo "usage: reel new <job folder>"; exit 1; }
+         mkdir -p "$1/src" "$1/caps/raw" "$1/work" "$1/out"
+         [ -e "$1/job.py" ] || cp "$KIT/job.template.py" "$1/job.py"
+         [ -e "$1/cards.py" ] || cp "$KIT/cards.template.py" "$1/cards.py"
+         echo "job folder ready: $1 (put the recording at $1/src/raw.mp4)" ;;
+  cards) exec "$PY" cards.py "$@" ;;
+  prep|cuts|segwords|build|render|qc) exec "$PY" "$KIT/$cmd.py" "$@" ;;
+  python) exec "$PY" "$@" ;;
+  *) echo "usage: reel setup | new <folder> | prep all | cuts | segwords | build | render <mode> | qc <check> | cards | python ..."; exit 1 ;;
+esac
