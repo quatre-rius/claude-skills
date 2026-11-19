@@ -36,6 +36,10 @@ Parla amb l'usuari en el seu idioma. Els programes del kit escriuen els seus mis
 Fes-ho tot tu. L'usuari no hauria d'haver d'instal·lar res a mà.
 
 1. **Troba la carpeta d'aquesta skill** (la que conté aquest fitxer). En direm `<skill>`.
+   - Si no hi ha `<skill>/kit/setup.sh`, la skill s'ha instal·lat només amb aquest fitxer. Baixa el kit del repositori públic:
+     `mkdir -p ~/.talking-head-reels && git clone --depth 1 https://github.com/quatre-rius/claude-skills ~/.talking-head-reels/claude-skills`
+     (si la carpeta ja hi és, actualitza-la amb `git -C ~/.talking-head-reels/claude-skills pull`). A partir d'aquí, `<skill>` és `~/.talking-head-reels/claude-skills/skills/talking-head-reels`.
+   - Sense git: `curl -fsSL https://github.com/quatre-rius/claude-skills/archive/refs/heads/main.tar.gz | tar -xz -C ~/.talking-head-reels`, i `<skill>` és `~/.talking-head-reels/claude-skills-main/skills/talking-head-reels`.
 2. **Executa l'instal·lador:** `bash <skill>/kit/setup.sh`
    - Instal·la a `~/.talking-head-reels/`: un entorn de Python, els models, les tipografies i un llançador.
    - Acaba amb `kit ready` o amb una llista `missing: ...` del que falta. Arregla el que falti i torna'l a executar; només descarrega el que encara no hi és.
