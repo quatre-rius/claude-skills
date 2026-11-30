@@ -30,7 +30,7 @@ else PY="python3"; PIP="python3 -m pip install -q --break-system-packages"; fi
 $PIP --upgrade pip >/dev/null 2>&1 || true
 $PIP "sherpa-onnx==1.13.8" || $PIP sherpa-onnx
 $PIP "rembg[cpu]==2.0.85" || $PIP "rembg[cpu]"
-$PIP onnxruntime opencv-python-headless soundfile scipy matplotlib pillow numpy
+$PIP "onnxruntime<2" "opencv-python-headless<5" "soundfile<1" "scipy<2" "matplotlib<4" "pillow<13" "numpy<3"   # upper bounds: a new major version must not break setup
 
 # ---- models
 get() { [ -s "$2" ] || { echo "downloading $(basename "$2")"; curl -fsSL --retry 3 -o "$2.part" "$1" && mv "$2.part" "$2"; }; }

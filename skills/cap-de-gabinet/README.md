@@ -29,7 +29,7 @@ Pots dir, per exemple:
 
 - Qualsevol IA que llegeixi skills. No cal executar codi.
 - Opcional: si la teva IA té accés al teu calendari o al correu, el pla s'ajusta més a la realitat. No envia, no accepta ni mou res sense que tu ho confirmis.
-- Opcional: si la IA pot desar fitxers, guarda les teves prioritats en un fitxer perquè no hagis de repetir-les cada dia.
+- Opcional: si la IA pot desar fitxers o té memòria, hi guarda les teves prioritats i el que esperes d'altres persones perquè no hagis de repetir-ho cada dia.
 
 ## Què s'instal·la
 
@@ -43,4 +43,4 @@ El que li expliques, i el calendari o el correu si li dones accés, ho veu la IA
 
 - **No sap què és urgent si no li ho dius.** Com més context li dones, millor és el pla.
 - **No envia correus ni accepta reunions** per si sola.
-- **No recorda res entre converses** si la teva IA no pot desar fitxers o no té memòria. En aquest cas, comença cada dia explicant-li què tens.
+- **No recorda res entre converses** si la teva IA no pot desar fitxers o no té memòria. En aquest cas, al final et dona un resum curt de com ha quedat tot: enganxa-l'hi l'endemà i continua on ho havies deixat.

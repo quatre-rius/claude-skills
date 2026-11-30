@@ -15,7 +15,7 @@ A partir de la transcripció o les notes d'una reunió, et prepara:
 ## Com va
 
 1. Li passes la transcripció o les notes de la reunió.
-2. Si no ho sap, et pregunta la data de la reunió i qui hi era.
+2. Si no ho sap, et pregunta la data de la reunió i qui hi era. Si la transcripció no porta noms («Parlant 1»), et demana qui és cadascú en lloc d'endevinar-ho.
 3. Et lliura les cinc parts.
 4. Revises el correu, el corregeixes i l'envies tu.
 

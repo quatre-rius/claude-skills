@@ -8,12 +8,14 @@ Quan tens una decisió amb conseqüències i no saps què triar, la IA:
 
 1. **Convoca cinc assessors** que pensen de maneres molt diferents: l'advocat del diable, el que torna a l'arrel, el que mira lluny, el de fora i el de dilluns al matí.
 2. **Cada un respon pel seu compte**, sense veure el que diuen els altres.
-3. **Es revisen entre ells sense saber qui ha dit què**: quina resposta és la més forta, quina té el punt cec més gran, i què se'ls ha escapat a tots.
+3. **Es revisen entre ells sense saber qui ha dit què**, cadascú des de la seva manera de pensar: quina resposta és la més forta, quina té el punt cec més gran, i què se'ls ha escapat a tots.
 4. **En surt un veredicte:** on coincideixen, on xoquen, el que se'ls escapava, una recomanació clara i el primer pas.
 
 ## Com va
 
 Li expliques la decisió i dius «passa-ho pel consell». Si la pregunta és massa vaga, et fa una sola pregunta. Al cap d'una estona tens el veredicte al xat.
+
+Si li expliques un dubte important sense demanar el consell, et respon normalment i t'ofereix convocar-lo. No el convoca pel seu compte, perquè gasta força més ús.
 
 Per exemple:
 
@@ -26,7 +28,7 @@ No és per a preguntes amb una sola resposta, ni per escriure textos, ni per res
 ## Què necessites
 
 - Qualsevol IA que llegeixi skills.
-- Funciona millor si la IA pot llançar agents (per exemple, Claude Code), perquè els cinc assessors són independents de veritat. Si no pot, ho fa tota sola i t'avisa que el resultat és menys fiable.
+- Funciona millor si la IA pot llançar agents (per exemple, Claude Code), perquè els cinc assessors són independents de veritat. Si no pot, ho fa tota sola, amb una sola revisió en lloc de cinc, i t'avisa que el resultat és menys fiable.
 - Com més context li donis (a qui vens, quant cobres, quant temps tens), més concret és el veredicte.
 
 ## Què s'instal·la
