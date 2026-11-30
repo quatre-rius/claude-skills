@@ -13,6 +13,11 @@ Les skills fan servir el format obert `SKILL.md`. Les nostres estan escrites per
 | Skill | Què fa | Què necessita |
 |---|---|---|
 | [talking-head-reels](skills/talking-head-reels) | Edita una gravació en brut d'algú parlant a càmera i en fa un reel vertical acabat | Una IA que pugui executar codi, Linux o macOS, uns 2 GB de disc |
+| [catala-natural](skills/catala-natural) | Escriu i revisa textos en català perquè sonin naturals i com tu | Qualsevol IA |
+| [reunio-a-tasques](skills/reunio-a-tasques) | Converteix una reunió en decisions, tasques amb responsable i termini, i un correu de resum | Qualsevol IA |
+| [revisa-la-teva-app](skills/revisa-la-teva-app) | Primera revisió d'una app feta amb IA abans de publicar-la | Una IA que pugui llegir el codi del projecte |
+| [cap-de-gabinet](skills/cap-de-gabinet) | Ordena les tasques, fa un pla realista del dia o la setmana i prepara reunions | Qualsevol IA |
+| [consell](skills/consell) | Passa una decisió difícil per cinc assessors i et torna un veredicte i un primer pas | Qualsevol IA; millor si pot llançar agents |
 
 N'anirem afegint a mesura que polim les que fem servir.
 
