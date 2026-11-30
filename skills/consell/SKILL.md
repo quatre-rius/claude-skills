@@ -27,7 +27,7 @@ No és per a:
 
 Si la pregunta no és del consell, respon-la directament i ja està.
 
-El consell costa onze respostes en lloc d'una i triga uns minuts. Si la persona l'ha demanat pel nom, convoca'l. Si només t'ha explicat un dubte, respon-li normalment i ofereix el consell en una línia («Si vols, ho passo pel consell: cinc punts de vista i un veredicte»). Que decideixi ella si la decisió s'ho val.
+El consell costa onze respostes en lloc d'una i triga uns minuts. Si la persona l'ha demanat pel nom, convoca'l. Si només t'ha explicat un dubte, respon-li normalment i ofereix el consell en una línia («Si vols, ho passo pel consell: cinc punts de vista i un veredicte»). Que decideixi ella si la decisió s'ho val. La resposta directa ha de ser curta: una opinió clara i el motiu, no un mini consell.
 
 ## Els cinc assessors
 
@@ -93,7 +93,7 @@ Aquest pas és el que fa que el consell sigui més que preguntar cinc vegades.
 
 Recull les cinc respostes i posa'ls una lletra de la A a la E, en un ordre a l'atzar, perquè ningú no sàpiga quin assessor ha escrit cada una. Treu-ne qualsevol frase que delati qui parla («com a advocat del diable…»).
 
-Llança cinc agents nous, alhora: **un per assessor, cadascun amb la seva manera de pensar**. Cada assessor revisa les cinc respostes anònimes, la seva inclosa, sense que li diguis quina és. Que revisi cadascú des del seu angle és el que fa que les cinc revisions siguin diferents; cinc revisors idèntics tornarien cinc vegades la mateixa revisió.
+Llança cinc agents nous, alhora: **un per assessor, cadascun amb la seva manera de pensar**. Cada assessor revisa les cinc respostes anònimes, la seva inclosa, sense que li diguis quina és. Que revisi cadascú des del seu angle és el que fa que les cinc revisions siguin diferents; cinc revisors idèntics tornarien cinc vegades la mateixa revisió. La primera pregunta els fa deixar de banda la resposta que més se'ls assembla, perquè, encara que no portin nom, cada assessor tendeix a reconèixer la seva i a votar-la.
 
 ```
 Ets [nom de l'assessor] en un consell de cinc assessors.
@@ -113,11 +113,11 @@ D: [...]
 E: [...]
 
 Revisa-les des de la teva manera de pensar. Respon tres preguntes, citant les respostes per la lletra:
-1. Quina resposta és la més forta, i per què?
+1. Deixant de banda la que més s'assembla a la teva manera de pensar, quina resposta és la més forta, i per què?
 2. Quina té el punt cec més gran, i quin és?
 3. Què se'ls ha escapat a totes cinc?
 
-No defensis cap resposta perquè s'assembli a la teva manera de pensar: jutja els arguments. Menys de 200 paraules. Directe.
+Jutja els arguments, no l'estil. Menys de 200 paraules. Directe.
 ```
 
 ### 4. El veredicte
@@ -152,7 +152,7 @@ Desa'n la transcripció només si la persona t'ho demana.
 
 ## Si no pots llançar agents
 
-En molts entorns no podràs llançar agents. El consell continua valent la pena, però l'has de fer d'una altra manera, perquè no et pots revisar a tu mateix de manera anònima.
+Si l'entorn no et deixa llançar agents, el consell continua valent la pena, però l'has de fer d'una altra manera, perquè no et pots revisar a tu mateix de manera anònima.
 
 1. **Escriu la pregunta del consell**, igual que amb agents.
 2. **Escriu les cinc respostes, una després de l'altra.** Abans de cada una, torna a llegir només la pregunta i la descripció d'aquell assessor, i porta la seva manera de pensar fins al final, encara que contradigui el que acabes d'escriure. No tornis enrere per retocar cap resposta ni les facis quadrar entre elles: si les cinc acaben dient coses compatibles, has escrit una sola opinió amb cinc veus. Comença per l'advocat del diable i el que torna a l'arrel, que són els que més costa de sostenir després d'haver llegit els altres.

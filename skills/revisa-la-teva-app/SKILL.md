@@ -19,7 +19,7 @@ Això és una primera passada, no una auditoria de seguretat. Digues-ho al princ
 
   Les respostes canvien la gravetat de tot el que trobis: una pàgina sense contrasenya és una millora en una eina que només fa servir ella al seu ordinador, i és greu si hi ha dades de clients.
 - **No canviïs res durant la revisió.** Primer l'informe; els canvis, després i només amb un sí. La persona ha de poder veure tot el que hi ha abans que es mogui res.
-- **Només llegeixes.** No provis d'entrar a l'aplicació publicada forçant res, no enviïs formularis amb dades inventades a producció i no executis ordres que modifiquin el projecte, la base de dades o el desplegament. Pots executar ordres que només llegeixen (`git log`, `git ls-files`, una auditoria de dependències).
+- **Només llegeixes.** No provis d'entrar a l'aplicació publicada forçant res, no enviïs formularis amb dades inventades a producció i no executis ordres que modifiquin el projecte, la base de dades o el desplegament. Pots executar ordres que només llegeixen (`git log`, `git ls-files`, una auditoria de dependències). Si una comprovació necessita escriure alguna cosa (per exemple, un fitxer de bloqueig per poder auditar les dependències), fes-la en una còpia temporal del projecte, no la deixis de fer.
 
 ## Què revises
 
@@ -69,6 +69,8 @@ Les ordres concretes i els patrons per a cada entorn (Next.js, Vite, Supabase, F
 ### 6. Dependències
 
 - Si el projecte té gestor de paquets, executa l'auditoria que li correspongui (per exemple, `npm audit`) i resumeix només el que és crític o alt i afecta codi que es publica. Una llista de cinquanta avisos no ajuda ningú.
+- Executa-la de veritat: no parlis de memòria de quines versions són vulnerables. Si falla perquè no hi ha fitxer de bloqueig, copia el projecte a una carpeta temporal, genera-hi el fitxer allà i audita la còpia.
+- Una vulnerabilitat crítica en el framework o en un paquet que rep peticions de fora (execució de codi, saltar-se l'autenticació) és **greu**, com qualsevol altra porta oberta. Una que només afecta eines de desenvolupament és, com a molt, «Important».
 - No executis `npm audit fix` ni cap ordre que actualitzi paquets: això és un canvi, i va després de l'informe.
 
 ### 7. Publicació i mòbil
@@ -76,7 +78,7 @@ Les ordres concretes i els patrons per a cada entorn (Next.js, Vite, Supabase, F
 - Les claus estan configurades a la plataforma on es publica (variables d'entorn), no al codi?
 - Es publicaria amb el mode de depuració activat, o amb fitxers de proves i dades d'exemple?
 - Si ja hi ha un enllaç de prova, demana a la persona que comprovi que funcionen els formularis, els botons i les connexions, i que l'obri també des del mòbil. Tu no ho pots veure com ella.
-- Mira si el disseny s'adapta a pantalles petites. Si es farà servir des del mòbil, digues què caldria ajustar. Això va sempre a «Millora»: no és un problema de seguretat.
+- Mira si el disseny s'adapta a pantalles petites (hi ha l'etiqueta `viewport`?, hi ha amplades fixes?). Si hi ha un problema concret que es veu al codi, digues-lo en una línia a «Millora». No opinis sobre el disseny ni suposis problemes que no pots veure: això és una revisió de seguretat.
 
 Si treballes a Claude Code, la persona també pot executar `/security-review`. Aquesta ordre revisa els canvis pendents de la branca actual, no tot el projecte, així que complementa aquesta revisió però no la substitueix.
 
@@ -86,7 +88,7 @@ Si treballes a Claude Code, la persona també pot executar `/security-review`. A
 - **Important:** no es pot aprofitar directament, o cal una condició que avui no es dona, però convé arreglar-ho aviat.
 - **Millora:** bones pràctiques i comoditat.
 
-Posa la gravetat segons el que passaria en **aquesta** aplicació, amb aquests usuaris i aquestes dades. I no exageris: si no has trobat res greu, digues-ho així, sense inventar problemes per omplir l'informe. Un informe que crida per tot ensenya a no fer-ne cas.
+Posa la gravetat segons el que passaria en **aquesta** aplicació, amb aquests usuaris i aquestes dades. I no exageris: si no has trobat res greu, digues-ho així a la primera frase, sense matisos al davant i sense inventar problemes per omplir l'informe. Tres millores de veritat valen més que vuit de farciment. Un informe que crida per tot ensenya a no fer-ne cas.
 
 ## L'informe
 
@@ -98,7 +100,7 @@ Escriu-lo en llenguatge planer, en l'idioma de la persona. Explica cada terme t�
    - **Per què és un problema**, amb un exemple concret del que podria fer algú.
    - **On és:** fitxer i línia.
    - **Com s'arregla**, i si ho pots fer tu o ho ha de fer ella en una altra plataforma.
-3. **El que està bé.** Dues o tres línies amb el que has comprovat i és correcte. Dona context a la resta i evita que tot sembli malament.
+3. **El que està bé.** Dues o tres línies amb el que has comprovat i és correcte, dient-ho amb totes les lletres («la clau `anon` pot ser pública», «`VITE_…` no és cap secret»). Dona context a la resta i evita que tot sembli malament.
 4. **El que no has pogut comprovar:** la configuració de la plataforma de publicació, les regles de la base de dades si només existeixen al tauler, el comportament real de l'app publicada.
 5. **Recordatori:** és una primera revisió, no una garantia.
 

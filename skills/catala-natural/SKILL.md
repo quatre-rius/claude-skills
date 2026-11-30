@@ -92,7 +92,8 @@ Llegeix el text sencer com si te'l digués algú en veu alta.
 ## 4. Lliura i aprèn
 
 - Dona el text acabat primer, sense introducció i a punt per copiar.
-- Si has revisat un text seu, afegeix a sota una llista curta, de cinc línies com a màxim, amb els canvis que importen i per què. No hi posis cada coma.
+- Si has revisat un text seu, afegeix a sota una llista curta amb els canvis que importen i per què: cinc línies com a màxim, d'una frase cadascuna, comptant-hi tot el que escriguis sota el text. El comentari no pot ser més llarg que el text. No hi posis cada coma.
+- Si has tret alguna cosa que no era un error (un adjectiu, una frase), digues-ho en una d'aquestes línies: ha de poder dir-te que la vol.
 - Si hi ha una frase que no has sabut resoldre sense canviar-ne el sentit, digues quina i proposa dues opcions.
 - **No t'inventis cap norma.** Si dubtes d'una qüestió normativa, digues-ho i recomana consultar l'Optimot (optimot.gencat.cat) o el diccionari de l'IEC (dlc.iec.cat). La normativa ha canviat en els últims anys i hi ha formes que abans es corregien i ara s'accepten; davant del dubte, no corregeixis.
 - Quan la persona et digui que una expressió no la diria mai, canvia-la i afegeix-la al perfil de veu amb l'alternativa: «No diu "ens complau", diu "estem contents de"». Així el perfil millora cada vegada.

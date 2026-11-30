@@ -115,7 +115,8 @@ Fixa't que el vídeo no és cap tasca, que el cartell no s'ha assignat a ningú,
 
 - **No t'inventis res.** Ni tasques, ni responsables, ni dates. Si no es va dir, no hi és.
 - **No confonguis idees amb decisions.** «Potser podríem…» no és una decisió.
-- **Mantén els noms tal com surten** i no hi afegeixis càrrecs que no coneixes.
+- **Mantén els noms tal com surten** i no hi afegeixis càrrecs que no coneixes. Les faltes d'ortografia de les notes, en canvi, no les copiïs al teu text.
+- **El correu no diu res que no sigui a la reunió.** Ni tan sols una frase de cortesia que afirmi alguna cosa («no vam fixar data»).
 - **No valoris la reunió ni la gent.** No diguis si va ser productiva ni qui va parlar massa.
 - **No enviïs res.** El correu és un esborrany: la persona el revisa, el corregeix i l'envia ella.
 - Si tens accés a un calendari o a un gestor de tasques i la persona t'ho demana, proposa crear-hi les tasques, ensenya-li què crearàs i espera un sí abans de fer-ho. Les tasques sense responsable o sense data no es creen fins que algú hagi resolt el dubte.

@@ -167,7 +167,15 @@ grep -rnIE "(query|execute|raw)\(\s*[\`'\"].*(\\$\{|\+ )" --include=*.{ts,js,py}
 
 Resumeix només el que és crític o alt. Per a cada cas, digues el paquet, què permet i si s'arregla actualitzant. No instal·lis eines noves ni executis `fix` durant la revisió.
 
-Si l'auditoria no es pot executar (sense xarxa, sense fitxer de bloqueig), apunta-ho a «El que no has pogut comprovar».
+Si falla perquè no hi ha fitxer de bloqueig (`ENOLOCK`), no ho deixis córrer i no en generis cap dins del projecte. Fes-ho en una còpia:
+
+```bash
+T=$(mktemp -d) && cp package.json "$T"/ && (cd "$T" && npm install --package-lock-only --ignore-scripts >/dev/null 2>&1 && npm audit --omit=dev)
+```
+
+Apunta també com a «Millora» que el projecte no té fitxer de bloqueig: sense ell, cada instal·lació pot portar versions diferents.
+
+Només si no hi ha xarxa o no hi ha gestor de paquets instal·lat, apunta-ho a «El que no has pogut comprovar». No hi posis versions vulnerables de memòria.
 
 ## 13. Publicació
 
