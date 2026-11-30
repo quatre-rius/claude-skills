@@ -48,7 +48,7 @@ Així la tens disponible a tots els teus projectes. Per fer-la servir només en 
 
 **Aplicació de Claude**
 
-Descarrega la carpeta `skills/talking-head-reels` en un zip i afegeix-la com a skill personalitzada a la configuració de Claude. Cal tenir activada l'execució de codi.
+GitHub no deixa descarregar una sola carpeta, així que: a la pàgina del repositori, clica **Code** i després **Download ZIP**; descomprimeix-lo; entra a `skills/` i comprimeix en un zip només la carpeta `talking-head-reels`. Afegeix aquest zip com a skill personalitzada a la configuració de Claude. Cal tenir activada l'execució de codi.
 
 **Altres IA**
 

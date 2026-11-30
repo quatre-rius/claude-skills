@@ -15,7 +15,7 @@ Reps el text acabat i, si era un text teu, una llista curta dels canvis que impo
 ## Com va
 
 1. Li demanes un text en català, o li passes un text per revisar.
-2. El primer cop, et demana dos o tres textos que hagis escrit tu (correus, publicacions, missatges) i et mostra el perfil de veu que n'ha tret.
+2. Si és un text curt o un text teu per revisar, s'hi posa directament. Si és un text llarg o el primer d'uns quants, et demana abans dos o tres textos que hagis escrit tu (correus, publicacions, missatges) i et mostra el perfil de veu que n'ha tret.
 3. Escriu o reescriu el text.
 4. Si alguna cosa no la diries, li dius, i ho afegeix al perfil.
 
@@ -40,6 +40,6 @@ Els textos que li dones els veu la IA que facis servir, amb les condicions d'aqu
 ## El que no fa
 
 - **No substitueix un corrector professional** per a textos oficials, legals o per publicar en paper.
-- **No s'inventa normes.** Si dubta, et diu que ho consultis a l'Optimot o al diccionari de l'IEC.
+- **No s'inventa normes.** Si dubta, et diu que ho consultis a l'Optimot o al diccionari de l'IEC. La llista de calcs que porta l'hem escrit nosaltres, no un lingüista: si hi veus un error, digue'ns-ho.
 - **Sense textos teus, el resultat és més genèric.** Sona natural, però no necessàriament com tu.
 - **Està feta sobretot des del català central.** Amb altres variants, revisa'n el resultat amb més cura i digue'ns què falla.

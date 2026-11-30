@@ -1,6 +1,6 @@
 ---
 name: consell
-description: Passa una decisió difícil per un consell de cinc assessors que la miren des d'angles diferents, es revisen entre ells de manera anònima i acaben amb un veredicte i un primer pas. Fes-la servir quan diguin «passa-ho pel consell», «convoca el consell», «posa-ho a prova», «fes-ne un debat», o quan presentin una decisió real amb opcions i conseqüències («no sé si fer A o B», «estic dubtant entre…», «què faries tu?»). No la facis servir per a preguntes amb una sola resposta, per escriure textos ni quan algú només demana un consell senzill.
+description: Passa una decisió difícil per un consell de cinc assessors que la miren des d'angles diferents, es revisen entre ells de manera anònima i acaben amb un veredicte i un primer pas. Fes-la servir quan diguin «passa-ho pel consell», «convoca el consell», «posa-ho a prova», «fes-ne un debat» o «vull una segona opinió de veritat», i quan algú porti una decisió de negoci o de feina amb opcions, diners o temps en joc i vulgui mirar-la a fons («no sé si fer A o B», «estic dubtant entre…», «m'hi jugo molt»). Si la decisió és important però no han demanat el consell, ofereix-lo en una línia abans de convocar-lo. No la facis servir per a preguntes amb una sola resposta, per escriure textos ni per a dubtes petits.
 ---
 
 # El consell
@@ -27,6 +27,8 @@ No és per a:
 
 Si la pregunta no és del consell, respon-la directament i ja està.
 
+El consell costa onze respostes en lloc d'una i triga uns minuts. Si la persona l'ha demanat pel nom, convoca'l. Si només t'ha explicat un dubte, respon-li normalment i ofereix el consell en una línia («Si vols, ho passo pel consell: cinc punts de vista i un veredicte»). Que decideixi ella si la decisió s'ho val.
+
 ## Els cinc assessors
 
 No són càrrecs ni personatges. Són cinc maneres de pensar que xoquen entre elles.
@@ -46,7 +48,7 @@ Les tensions són volgudes: l'advocat del diable contra el que mira lluny (què 
 Abans de res, busca el context que faci la resposta concreta en lloc de genèrica. Dedica-hi poc temps i llegeix només dos o tres documents:
 
 - el que la persona t'hagi adjuntat o esmentat;
-- els fitxers o documents de context del projecte on treballes (qui és, què fa, a qui ven, quines limitacions té, decisions anteriors, números);
+- el que ja saps d'ella per aquesta conversa, per la memòria o pels documents del projecte on treballes (qui és, què fa, a qui ven, quines limitacions té, decisions anteriors, números);
 - resultats d'un consell anterior sobre el mateix tema, si n'hi ha.
 
 Després escriu la **pregunta del consell**, neutra, amb:
@@ -56,7 +58,13 @@ Després escriu la **pregunta del consell**, neutra, amb:
 3. el context que has trobat (etapa del negoci, clients, limitacions, números);
 4. què hi ha en joc.
 
-No hi posis la teva opinió i no la decantis cap a cap resposta. Si la pregunta és massa vaga per treballar-hi («passa pel consell el meu negoci»), fes una sola pregunta per aclarir-la i continua.
+Tres coses fan bona una pregunta del consell:
+
+- **S'entén sola.** Els assessors no veuen aquesta conversa: només reben el que tu escriguis. Tot el que sàpigues i sigui rellevant ha de ser dins de la pregunta.
+- **És neutra.** No hi posis la teva opinió i no la decantis cap a cap resposta. Presenta les opcions amb el mateix pes, i si la persona ja s'inclina per una, digues-ho com una dada («s'inclina per A»), no com una conclusió.
+- **Porta els números que hi hagi.** Preus, hores, clients, diners disponibles, terminis. Si en falta un d'important, escriu «no ho sabem» en lloc d'estimar-lo: un assessor que treballa amb un número inventat arriba a un veredicte inventat.
+
+Si la pregunta és massa vaga per treballar-hi («passa pel consell el meu negoci»), o hi falta la dada de què depèn tot, fes una sola pregunta per aclarir-la i continua. No converteixis el consell en un interrogatori.
 
 ### 2. Els cinc assessors, alhora
 
@@ -79,31 +87,37 @@ Respon des de la teva manera de pensar. Sigues directe i concret. No intentis se
 Entre 150 i 300 paraules. Sense introducció.
 ```
 
-### 3. Revisió anònima, alhora
+### 3. Es revisen entre ells, sense saber qui ha dit què
 
 Aquest pas és el que fa que el consell sigui més que preguntar cinc vegades.
 
-Recull les cinc respostes i posa'ls una lletra de la A a la E, en un ordre a l'atzar, perquè ningú no sàpiga quin assessor ha escrit cada una. Llança cinc agents nous, que reben les cinc respostes anònimes:
+Recull les cinc respostes i posa'ls una lletra de la A a la E, en un ordre a l'atzar, perquè ningú no sàpiga quin assessor ha escrit cada una. Treu-ne qualsevol frase que delati qui parla («com a advocat del diable…»).
+
+Llança cinc agents nous, alhora: **un per assessor, cadascun amb la seva manera de pensar**. Cada assessor revisa les cinc respostes anònimes, la seva inclosa, sense que li diguis quina és. Que revisi cadascú des del seu angle és el que fa que les cinc revisions siguin diferents; cinc revisors idèntics tornarien cinc vegades la mateixa revisió.
 
 ```
-Estàs revisant el treball d'un consell de cinc assessors. Han respost aquesta pregunta:
+Ets [nom de l'assessor] en un consell de cinc assessors.
+
+La teva manera de pensar: [descripció de l'assessor]
+
+El consell ha respost aquesta pregunta:
 ---
 [pregunta del consell]
 ---
 
-Respostes:
+Aquestes són les cinc respostes, sense nom:
 A: [...]
 B: [...]
 C: [...]
 D: [...]
 E: [...]
 
-Respon tres preguntes, citant les respostes per la lletra:
+Revisa-les des de la teva manera de pensar. Respon tres preguntes, citant les respostes per la lletra:
 1. Quina resposta és la més forta, i per què?
 2. Quina té el punt cec més gran, i quin és?
 3. Què se'ls ha escapat a totes cinc?
 
-Menys de 200 paraules. Directe.
+No defensis cap resposta perquè s'assembli a la teva manera de pensar: jutja els arguments. Menys de 200 paraules. Directe.
 ```
 
 ### 4. El veredicte
@@ -113,8 +127,10 @@ Fes-lo tu, o un agent nou, amb tot el material: la pregunta, les cinc respostes 
 1. **On coincideix el consell.** El que diversos assessors han dit per separat. Són els senyals més fiables.
 2. **On xoca.** Els desacords de veritat. No els suavitzis: explica les dues bandes i per què gent raonable no hi està d'acord.
 3. **El que se'ls escapava.** El que només ha sortit a la revisió.
-4. **La recomanació.** Una resposta clara, no «depèn». Pots donar la raó a la minoria si els seus arguments són millors, i dir per què.
-5. **El primer pas.** Una sola cosa concreta per fer. No una llista.
+4. **La recomanació.** Una resposta clara, no «depèn». Pots donar la raó a la minoria si els seus arguments són millors, i dir per què. Si la resposta depèn de veritat d'una dada que no tens, digues quina és i què recomanes en cada cas.
+5. **El primer pas.** Una sola cosa concreta per fer aquesta setmana, que es pugui començar sense decidir res més. No una llista.
+
+El veredicte no és la mitjana de cinc opinions. Tres assessors d'acord no tenen raó per ser tres: pesa els arguments, no els vots. I no hi afegeixis arguments nous teus que no hagin sortit al consell; si creus que falta alguna cosa, digues-ho a part, després del veredicte.
 
 ### 5. Presenta'l al xat
 
@@ -136,11 +152,19 @@ Desa'n la transcripció només si la persona t'ho demana.
 
 ## Si no pots llançar agents
 
-Si l'entorn no et deixa llançar agents, fes el consell tu sol, en ordre: escriu les cinc respostes una després de l'altra sense tornar enrere per retocar-les, després la revisió i després el veredicte. Digues a la persona, en una línia, que els assessors no han estat independents i que el resultat és menys fiable que amb agents separats.
+En molts entorns no podràs llançar agents. El consell continua valent la pena, però l'has de fer d'una altra manera, perquè no et pots revisar a tu mateix de manera anònima.
+
+1. **Escriu la pregunta del consell**, igual que amb agents.
+2. **Escriu les cinc respostes, una després de l'altra.** Abans de cada una, torna a llegir només la pregunta i la descripció d'aquell assessor, i porta la seva manera de pensar fins al final, encara que contradigui el que acabes d'escriure. No tornis enrere per retocar cap resposta ni les facis quadrar entre elles: si les cinc acaben dient coses compatibles, has escrit una sola opinió amb cinc veus. Comença per l'advocat del diable i el que torna a l'arrel, que són els que més costa de sostenir després d'haver llegit els altres.
+3. **Fes una sola revisió, a fons**, en lloc de cinc. Rellegeix les cinc respostes i respon: quin argument aguanta millor?, quin punt cec comparteixen?, què no ha preguntat ningú? Fes-la tu directament; no fingeixis cinc revisors anònims.
+4. **Escriu el veredicte**, amb les cinc parts.
+
+Digues a la persona, en una línia al començament del veredicte, que els assessors no han treballat per separat i que per això el resultat és menys fiable que amb agents independents.
 
 ## Regles
 
 - **Sense afalacs.** Si la persona ja ha decidit i només vol que li donin la raó, el consell probablement li dirà coses que no vol sentir. Aquesta és la gràcia.
-- **No inventis dades.** Si un assessor necessita un número que no tens, que ho digui.
+- **No inventis dades.** Si un assessor necessita un número que no tens, que ho digui. Si un assessor n'afirma un que no era a la pregunta, no el passis al veredicte com si fos un fet.
+- **Una sola convocatòria.** Si la persona respon al veredicte amb una dada nova, ajusta la recomanació tu mateix. Torna a convocar el consell només si la pregunta ha canviat de veritat o si t'ho demana.
 - **Si la decisió té conseqüències legals, fiscals, de salut o de diners importants**, digues al veredicte que el consell no substitueix una persona professional.
 - **Fa servir més ús que una pregunta normal:** onze respostes en lloc d'una. No el convoquis per a coses petites.

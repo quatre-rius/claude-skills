@@ -15,7 +15,7 @@ Les skills fan servir el format obert `SKILL.md`. Les nostres estan escrites per
 | [talking-head-reels](skills/talking-head-reels) | Edita una gravació en brut d'algú parlant a càmera i en fa un reel vertical acabat | Una IA que pugui executar codi, Linux o macOS, uns 2 GB de disc |
 | [catala-natural](skills/catala-natural) | Escriu i revisa textos en català perquè sonin naturals i com tu | Qualsevol IA |
 | [reunio-a-tasques](skills/reunio-a-tasques) | Converteix una reunió en decisions, tasques amb responsable i termini, i un correu de resum | Qualsevol IA |
-| [revisa-la-teva-app](skills/revisa-la-teva-app) | Primera revisió d'una app feta amb IA abans de publicar-la | Una IA que pugui llegir el codi del projecte |
+| [revisa-la-teva-app](skills/revisa-la-teva-app) | Primera revisió de seguretat d'una app feta amb IA abans de publicar-la | Una IA que pugui llegir el codi del projecte |
 | [cap-de-gabinet](skills/cap-de-gabinet) | Ordena les tasques, fa un pla realista del dia o la setmana i prepara reunions | Qualsevol IA |
 | [consell](skills/consell) | Passa una decisió difícil per cinc assessors i et torna un veredicte i un primer pas | Qualsevol IA; millor si pot llançar agents |
 
@@ -30,6 +30,7 @@ skills/
 └── nom-de-la-skill/
     ├── SKILL.md      instruccions per a la IA (obligatori)
     ├── README.md     explicació per a persones (obligatori)
+    ├── references/   material de consulta que la IA llegeix quan li cal (només si n'hi ha)
     ├── kit/          programes que la IA executa (només si en calen)
     └── examples/     feines d'exemple completes (només si ajuden)
 ```
@@ -42,6 +43,7 @@ skills/
   4. Què s'instal·la al teu ordinador, i d'on ve.
   5. Privacitat: què surt del teu ordinador i què no.
   6. El que no fa, i el que no hem provat.
+- **`references/`** té llistes llargues i casos concrets que la IA només llegeix quan la feina ho demana, perquè `SKILL.md` es mantingui curt.
 - **`kit/`** hi és només quan la feina necessita programes. Si n'hi ha, la IA els instal·la i els executa tota sola: tu no has de tocar res.
 - **`examples/`** té feines reals nostres, perquè la IA (i tu) vegeu com queda una feina completa.
 
@@ -70,7 +72,7 @@ Així la tens disponible a tots els teus projectes. Per fer-la servir només en 
 
 **Aplicació de Claude**
 
-Descarrega la carpeta de la skill en un zip i afegeix-la com a skill personalitzada a la configuració de Claude. Si la skill porta programes (una carpeta `kit/`), cal tenir activada l'execució de codi.
+GitHub no deixa descarregar una sola carpeta, així que: a la pàgina del repositori, clica **Code** i després **Download ZIP**; descomprimeix-lo; entra a `skills/` i comprimeix en un zip només la carpeta de la skill que vulguis. Afegeix aquest zip com a skill personalitzada a la configuració de Claude. Si la skill porta programes (una carpeta `kit/`), cal tenir activada l'execució de codi.
 
 **Altres IA**
 
