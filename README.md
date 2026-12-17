@@ -18,6 +18,7 @@ Les skills fan servir el format obert `SKILL.md`. Les nostres estan escrites per
 | [revisa-la-teva-app](skills/revisa-la-teva-app) | Primera revisió de seguretat d'una app feta amb IA abans de publicar-la | Una IA que pugui llegir el codi del projecte |
 | [cap-de-gabinet](skills/cap-de-gabinet) | Ordena les tasques, fa un pla realista del dia o la setmana i prepara reunions | Qualsevol IA |
 | [consell](skills/consell) | Passa una decisió difícil per cinc assessors i et torna un veredicte i un primer pas | Qualsevol IA; millor si pot llançar agents |
+| [obsidian-endrecat](skills/obsidian-endrecat) | Munta la teva bòveda d'Obsidian a partir d'una entrevista i la manté endreçada amb un guardià diari | L'aplicació d'escriptori de Claude i Obsidian |
 
 N'anirem afegint a mesura que polim les que fem servir.
 
